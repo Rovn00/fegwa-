@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ДИМАStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a class="logo" href="#home">ДИМАStore</a>
+            <div class="links">
+                <a href="#catalog">Каталог</a>
+                <a href="#deals">Акции</a>
+                <a href="#faq">FAQ</a>
+                <a href="#support">Поддержка</a>
+            </div>
+            <button id="themeBtn" class="btn light-btn" type="button">Тёмная тема</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="section hero">
+            <div>
+                <p class="small-title">Интернет-магазин цифровых услуг</p>
+                <h1>Игры, подписки и пополнение баланса</h1>
+                <a class="btn blue-btn" href="#catalog">Смотреть каталог</a>
+                <button id="openModalBtn" class="btn" type="button">гарантии</button>
+            </div>
+            <div id="heroCard" class="info-card" tabindex="0">
+                <img class="hero-img" src="images/sps.jpg" alt="Цифровые товары">
+                <h2>спасибо что доверяете нам</h2>
+                <p>После покупки товар приходит на почту.</p>
+                <p class="hint">эта тема кароч реагирует если g жмать</p>
+            </div>
+        </section>
+
+        <section id="catalog" class="section">
+            <p class="small-title">Каталог</p>
+            <h2>Популярные товары</h2>
+            <div id="tabs" class="tabs">
+                <button class="tab active" type="button" data-category="all">Все</button>
+                <button class="tab" type="button" data-category="game">Игры</button>
+                <button class="tab" type="button" data-category="sub">Подписки</button>
+                <button class="tab" type="button" data-category="pay">Пополнение</button>
+            </div>
+            <div class="catalog-grid">
+                <div id="products" class="products"></div>
+                <aside class="cart">
+                    <h3>Корзина</h3>
+                    <ul id="cartList"></ul>
+                    <p><b>Итого:</b> <span id="totalPrice">0</span> ₽</p>
+                    <button id="clearCartBtn" class="btn blue-btn full" type="button">Очистить корзину</button>
+                </aside>
+            </div>
+        </section>
+
+        <section id="deals" class="section">
+            <p class="small-title">Акции</p>
+            <div class="slider">
+                <button id="prevBtn" class="slider-btn" type="button">‹</button>
+                <article class="slide">
+                    <h3 id="slideTitle"></h3>
+                    <p id="slideText"></p>
+                </article>
+                <button id="nextBtn" class="slider-btn" type="button">›</button>
+            </div>
+            <p class="hint">можно менять стрелачками туда сюда</p>
+        </section>
+
+        <section id="faq" class="section">
+            <p class="small-title">FAQ</p>
+            <h2>Частые вопросы</h2>
+            <div id="accordion" class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-title" type="button">Как получить товар?</button>
+                    <p class="accordion-text">ну после отправки денег просто ждите, а там посмотрим</p>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-title" type="button">Можно ли вернуть деньги?</button>
+                    <p class="accordion-text">нельзя, все происходит добровольно, возвращению не подлежит</p>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-title" type="button">какое число я загадал?</button>
+                    <p class="accordion-text">67</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="support" class="section">
+            <p class="small-title">Поддержка</p>
+            <form id="supportForm" class="form" novalidate>
+                <label>
+                    ваше имя
+                    <input id="nameInput" type="text" placeholder="имя">
+                </label>
+                <label>
+                    эмейл
+                    <input id="emailInput" type="email" placeholder="example@mail.com">
+                </label>
+                <label>
+                    ваш вопрос
+                    <textarea id="messageInput" rows="4" placeholder="Что вас беспокоит?"></textarea>
+                </label>
+                <button class="btn blue-btn" type="submit">Отправить</button>
+                <p id="formMessage" class="form-message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>ДИМАStore © 2026.</p>
+    </footer>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-box">
+            <button id="closeModalBtn" class="modal-close" type="button">×</button>
+            <h2>какие гарантии что товар придет?</h2>
+            <ul>
+                <li>да да брат все точно будет</li>
+                <li>я напродовал уже на ляяяям двести</li>
+                <li>точно все будет не бойся брат</li>
+                <li>клянусь все товары дойдут, ты главное покупай</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
